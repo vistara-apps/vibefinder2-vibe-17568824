@@ -13,42 +13,64 @@ module.exports = {
         bg: 'hsl(0, 0%, 98%)',
         surface: 'hsl(0, 0%, 100%)',
       },
-      fontFamily: {
-        sans: ['Inter', 'sans-serif'],
-      },
-      fontSize: {
-        'display': ['3.5rem', { lineHeight: '1', fontWeight: '800' }],
-        'heading': ['1.5rem', { lineHeight: '1.2', fontWeight: '700' }],
-      },
       borderRadius: {
-        'sm': '4px',
-        'md': '8px',
-        'lg': '12px',
+        sm: '4px',
+        md: '8px',
+        lg: '12px',
       },
       spacing: {
-        'sm': '8px',
-        'md': '16px',
-        'lg': '32px',
+        sm: '8px',
+        md: '16px',
+        lg: '32px',
       },
       boxShadow: {
-        'card': '0 4px 12px hsla(0, 0%, 0%, 0.08)',
-        'modal': '0 16px 48px hsla(0, 0%, 0%, 0.16)',
+        card: '0 4px 12px hsla(0, 0%, 0%, 0.08)',
+        modal: '0 16px 48px hsla(0, 0%, 0%, 0.16)',
       },
-      animation: {
-        'fade-in': 'fadeIn 0.2s ease-out',
-        'slide-up': 'slideUp 0.4s ease-out',
+      transitionDuration: {
+        fast: '100ms',
+        base: '200ms',
+        slow: '400ms',
       },
-      keyframes: {
-        fadeIn: {
-          '0%': { opacity: '0' },
-          '100%': { opacity: '1' },
-        },
-        slideUp: {
-          '0%': { transform: 'translateY(20px)', opacity: '0' },
-          '100%': { transform: 'translateY(0)', opacity: '1' },
+      transitionTimingFunction: {
+        'ease-out': 'ease-out',
+      },
+      typography: {
+        DEFAULT: {
+          css: {
+            color: 'white',
+            a: {
+              color: 'hsl(158, 75%, 50%)',
+              '&:hover': {
+                color: 'hsl(158, 75%, 60%)',
+              },
+            },
+            h1: {
+              color: 'white',
+            },
+            h2: {
+              color: 'white',
+            },
+            h3: {
+              color: 'white',
+            },
+            h4: {
+              color: 'white',
+            },
+            strong: {
+              color: 'white',
+            },
+            code: {
+              color: 'white',
+            },
+            figcaption: {
+              color: 'rgba(255, 255, 255, 0.7)',
+            },
+          },
         },
       },
     },
   },
   plugins: [],
 }
+
